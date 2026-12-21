@@ -2,19 +2,20 @@
   "meta": {
     "name": "List of Goods Produced by Child Labor or Forced Labor",
     "publisher": "U.S. Department of Labor, Bureau of International Labor Affairs",
-    "edition": "2024",
+    "edition": "2026",
     "sourceUrl": "https://www.dol.gov/agencies/ilab/reports/child-labor/list-of-goods",
-    "retrievedAt": "2026-11-25T18:24:53.971Z",
+    "retrievedAt": "2026-12-21T15:07:52.501Z",
     "sample": false
   },
   "goods": [
+    "Abaca",
     "Açaí Berries",
     "Alcoholic Beverages",
     "Aluminum",
     "Amber",
     "Animal Feed",
     "Artificial Flowers",
-    "Auto Parts and Components (Aluminum)",
+    "Auto Parts and Components (aluminum)",
     "Bagasse",
     "Baked Goods",
     "Bamboo",
@@ -23,6 +24,8 @@
     "Beans (green beans)",
     "Beans (green, soy, yellow)",
     "Beef",
+    "Beryllium",
+    "Bicycles",
     "Bidis (hand-rolled cigarettes)",
     "Biofuel",
     "Bovines",
@@ -44,7 +47,7 @@
     "Chile Peppers",
     "Chocolate",
     "Christmas Decorations",
-    "Cigarettes (Tobacco)",
+    "Cigarettes (tobacco)",
     "Citrus Fruits",
     "Cloves",
     "Coal",
@@ -57,13 +60,16 @@
     "Coconut Oil",
     "Coconuts",
     "Coffee",
-    "Cooking Oil (Palm Oil Blends)",
+    "Concrete",
+    "Cooking Oil (palm oil blends)",
     "Copper Ore",
     "Copper Products",
     "Copra Meal",
     "Corn",
     "Cotton",
     "Cottonseed (hybrid)",
+    "Cottonseed Meal",
+    "Cottonseed Oil",
     "Crude Palm Kernel Oil",
     "Crude Palm Oil",
     "Cucumbers",
@@ -71,12 +77,15 @@
     "Dairy Products",
     "Diamonds",
     "Dried Fish",
+    "Drones",
     "Eggplants",
     "Electrolytic Copper Products",
     "Electronics",
     "Embellished Textiles",
     "Emeralds",
+    "Estrogen Products",
     "Fashion Accessories",
+    "Ferronickel",
     "Fireworks",
     "Fish",
     "Fish Oil",
@@ -84,19 +93,20 @@
     "Flowers",
     "Footwear",
     "Footwear (sandals)",
-    "Fruits (Pome and Stone)",
+    "Fruits (pome and stone)",
     "Furfural",
     "Furniture",
     "Furniture (steel)",
     "Garlic",
     "Garments",
-    "Garments (Cotton)",
+    "Garments (cotton)",
     "Gems",
-    "Glass",
     "Glass Bangles",
     "Gloves",
     "Goats",
     "Gold",
+    "Gold Jewelry",
+    "Gold Products",
     "Granite",
     "Granite (crushed)",
     "Grapes",
@@ -105,6 +115,9 @@
     "Hair Products",
     "Hazelnuts",
     "Hogs",
+    "Home Textiles (cotton)",
+    "Horses",
+    "Hygiene Products (cotton)",
     "Incense (agarbatti)",
     "Indium",
     "Iron",
@@ -122,6 +135,7 @@
     "Lobsters",
     "Locks",
     "Lumber",
+    "Magnesium",
     "Manganese",
     "Manioc/Cassava",
     "Matches",
@@ -132,6 +146,7 @@
     "Molasses",
     "Nails",
     "Nickel",
+    "Nickel Pig Iron",
     "Nile Perch (fish)",
     "Oleochemicals",
     "Olives",
@@ -150,6 +165,7 @@
     "Pornography",
     "Potatoes",
     "Poultry",
+    "Pregnant Mare Urine",
     "Pulses (legumes)",
     "Pyrotechnics",
     "Raw Sugar",
@@ -180,6 +196,9 @@
     "Solar Cells",
     "Solar Modules",
     "Squid",
+    "Stainless Steel",
+    "Steel",
+    "Stevia",
     "Stones",
     "Stones (limestone)",
     "Stones (pumice)",
@@ -189,15 +208,16 @@
     "Sunflowers",
     "Surgical Instruments",
     "Sweet Potatoes",
+    "Tantalum",
     "Tantalum Ore (coltan)",
     "Tanzanite (gems)",
     "Tea",
     "Teak",
     "Textiles",
-    "Textiles (Cotton)",
+    "Textiles (cotton)",
     "Textiles (hand-woven)",
     "Thread/Yarn",
-    "Thread/Yarn (Cotton)",
+    "Thread/Yarn (cotton)",
     "Tilapia (fish)",
     "Timber",
     "Tin",
@@ -209,6 +229,7 @@
     "Trona (mineral)",
     "Tungsten Ore (wolframite)",
     "Vanilla",
+    "Walnuts",
     "Wheat",
     "Yerba Mate (stimulant plant)",
     "Zinc"
@@ -381,13 +402,6 @@
       "exploitation": [
         "child_labor",
         "forced_labor"
-      ]
-    },
-    {
-      "country": "Bangladesh",
-      "good": "Glass",
-      "exploitation": [
-        "child_labor"
       ]
     },
     {
@@ -663,13 +677,6 @@
     {
       "country": "Brazil",
       "good": "Corn",
-      "exploitation": [
-        "child_labor"
-      ]
-    },
-    {
-      "country": "Brazil",
-      "good": "Cotton",
       "exploitation": [
         "child_labor"
       ]
@@ -959,6 +966,20 @@
     },
     {
       "country": "Cambodia",
+      "good": "Poultry",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Cambodia",
+      "good": "Rice",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Cambodia",
       "good": "Rubber",
       "exploitation": [
         "child_labor"
@@ -1057,7 +1078,7 @@
     },
     {
       "country": "China",
-      "good": "Auto Parts and Components (Aluminum)",
+      "good": "Auto Parts and Components (aluminum)",
       "exploitation": [
         "inputs_forced_labor"
       ],
@@ -1066,6 +1087,13 @@
           "country": "China",
           "good": "Aluminum"
         }
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Beryllium",
+      "exploitation": [
+        "forced_labor"
       ]
     },
     {
@@ -1100,11 +1128,44 @@
     },
     {
       "country": "China",
+      "good": "Copper Ore",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
       "good": "Cotton",
       "exploitation": [
         "child_labor",
         "forced_labor",
         "forced_child_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Cottonseed Meal",
+      "exploitation": [
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "China",
+          "good": "Cotton"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Cottonseed Oil",
+      "exploitation": [
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "China",
+          "good": "Cotton"
+        }
       ]
     },
     {
@@ -1117,6 +1178,10 @@
         {
           "country": "Democratic Republic of the Congo",
           "good": "Copper Ore"
+        },
+        {
+          "country": "Zambia",
+          "good": "Copper Ore"
         }
       ]
     },
@@ -1127,6 +1192,19 @@
         "child_labor",
         "forced_labor",
         "forced_child_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Estrogen Products",
+      "exploitation": [
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "China",
+          "good": "Pregnant Mare Urine"
+        }
       ]
     },
     {
@@ -1160,7 +1238,7 @@
     },
     {
       "country": "China",
-      "good": "Garments (Cotton)",
+      "good": "Garments (cotton)",
       "exploitation": [
         "inputs_forced_labor"
       ],
@@ -1180,6 +1258,13 @@
     },
     {
       "country": "China",
+      "good": "Gold",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
       "good": "Hair Products",
       "exploitation": [
         "forced_labor"
@@ -1187,7 +1272,28 @@
     },
     {
       "country": "China",
+      "good": "Iron",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
       "good": "Jujubes",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Lead",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Lithium",
       "exploitation": [
         "forced_labor"
       ]
@@ -1206,7 +1312,25 @@
         {
           "country": "Democratic Republic of the Congo",
           "good": "Copper Ore"
+        },
+        {
+          "country": "Zambia",
+          "good": "Copper Ore"
         }
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Magnesium",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Manganese",
+      "exploitation": [
+        "forced_labor"
       ]
     },
     {
@@ -1219,6 +1343,13 @@
     {
       "country": "China",
       "good": "Nails",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Nickel",
       "exploitation": [
         "forced_labor"
       ]
@@ -1265,6 +1396,13 @@
     },
     {
       "country": "China",
+      "good": "Pregnant Mare Urine",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
       "good": "Solar Cells",
       "exploitation": [
         "inputs_forced_labor"
@@ -1298,6 +1436,33 @@
     },
     {
       "country": "China",
+      "good": "Steel",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Stevia",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Tantalum",
+      "exploitation": [
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Democratic Republic of the Congo",
+          "good": "Tantalum Ore"
+        }
+      ]
+    },
+    {
+      "country": "China",
       "good": "Textiles",
       "exploitation": [
         "child_labor",
@@ -1306,7 +1471,7 @@
     },
     {
       "country": "China",
-      "good": "Textiles (Cotton)",
+      "good": "Textiles (cotton)",
       "exploitation": [
         "inputs_forced_labor"
       ],
@@ -1326,7 +1491,7 @@
     },
     {
       "country": "China",
-      "good": "Thread/Yarn (Cotton)",
+      "good": "Thread/Yarn (cotton)",
       "exploitation": [
         "inputs_forced_labor"
       ],
@@ -1351,6 +1516,13 @@
         "child_labor",
         "forced_labor",
         "forced_child_labor"
+      ]
+    },
+    {
+      "country": "China",
+      "good": "Zinc",
+      "exploitation": [
+        "forced_labor"
       ]
     },
     {
@@ -1392,7 +1564,7 @@
     },
     {
       "country": "Colombia",
-      "good": "Fruits (Pome and Stone)",
+      "good": "Fruits (pome and stone)",
       "exploitation": [
         "child_labor"
       ]
@@ -1437,6 +1609,13 @@
       "good": "Coffee",
       "exploitation": [
         "child_labor"
+      ]
+    },
+    {
+      "country": "Costa Rica",
+      "good": "Fish",
+      "exploitation": [
+        "forced_labor"
       ]
     },
     {
@@ -1696,6 +1875,13 @@
     },
     {
       "country": "Ecuador",
+      "good": "Abaca",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "Ecuador",
       "good": "Bananas",
       "exploitation": [
         "child_labor"
@@ -1814,13 +2000,6 @@
       ]
     },
     {
-      "country": "El Salvador",
-      "good": "Sugarcane",
-      "exploitation": [
-        "child_labor"
-      ]
-    },
-    {
       "country": "Eswatini",
       "good": "Bovines",
       "exploitation": [
@@ -1830,6 +2009,13 @@
     {
       "country": "Ethiopia",
       "good": "Cattle",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Ethiopia",
+      "good": "Cereal Grains",
       "exploitation": [
         "child_labor"
       ]
@@ -2093,7 +2279,7 @@
     },
     {
       "country": "India",
-      "good": "Cooking Oil (Palm Oil Blends)",
+      "good": "Cooking Oil (palm oil blends)",
       "exploitation": [
         "inputs_child_labor",
         "inputs_forced_labor"
@@ -2119,6 +2305,19 @@
         "child_labor",
         "forced_labor",
         "forced_child_labor"
+      ]
+    },
+    {
+      "country": "India",
+      "good": "Electrolytic Copper Products",
+      "exploitation": [
+        "inputs_child_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Zambia",
+          "good": "Copper Ore"
+        }
       ]
     },
     {
@@ -2288,6 +2487,19 @@
     },
     {
       "country": "Indonesia",
+      "good": "Cigarettes (tobacco)",
+      "exploitation": [
+        "inputs_child_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Indonesia",
+          "good": "Tobacco"
+        }
+      ]
+    },
+    {
+      "country": "Indonesia",
       "good": "Crude Palm Kernel Oil",
       "exploitation": [
         "inputs_child_labor",
@@ -2311,6 +2523,19 @@
         {
           "country": "Indonesia",
           "good": "Palm Fruit"
+        }
+      ]
+    },
+    {
+      "country": "Indonesia",
+      "good": "Ferronickel",
+      "exploitation": [
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Indonesia",
+          "good": "Nickel"
         }
       ]
     },
@@ -2341,6 +2566,19 @@
       "good": "Nickel",
       "exploitation": [
         "forced_labor"
+      ]
+    },
+    {
+      "country": "Indonesia",
+      "good": "Nickel Pig Iron",
+      "exploitation": [
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Indonesia",
+          "good": "Nickel"
+        }
       ]
     },
     {
@@ -2402,6 +2640,19 @@
     },
     {
       "country": "Indonesia",
+      "good": "Stainless Steel",
+      "exploitation": [
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Indonesia",
+          "good": "Nickel"
+        }
+      ]
+    },
+    {
+      "country": "Indonesia",
       "good": "Tin",
       "exploitation": [
         "child_labor"
@@ -2445,6 +2696,13 @@
     },
     {
       "country": "Kenya",
+      "good": "Cereal Grains",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Kenya",
       "good": "Coffee",
       "exploitation": [
         "child_labor"
@@ -2452,7 +2710,27 @@
     },
     {
       "country": "Kenya",
+      "good": "Concrete",
+      "exploitation": [
+        "inputs_child_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Kenya",
+          "good": "Sand"
+        }
+      ]
+    },
+    {
+      "country": "Kenya",
       "good": "Fish",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Kenya",
+      "good": "Garments",
       "exploitation": [
         "child_labor"
       ]
@@ -2467,6 +2745,13 @@
     {
       "country": "Kenya",
       "good": "Khat/Miraa (stimulant plant)",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Kenya",
+      "good": "Melons",
       "exploitation": [
         "child_labor"
       ]
@@ -2535,6 +2820,13 @@
       ]
     },
     {
+      "country": "Kyrgyz Republic",
+      "good": "Walnuts",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
       "country": "Lebanon",
       "good": "Potatoes",
       "exploitation": [
@@ -2571,6 +2863,13 @@
     },
     {
       "country": "Madagascar",
+      "good": "Garments",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "Madagascar",
       "good": "Mica",
       "exploitation": [
         "child_labor"
@@ -2599,7 +2898,7 @@
     },
     {
       "country": "Malawi",
-      "good": "Cigarettes (Tobacco)",
+      "good": "Cigarettes (tobacco)",
       "exploitation": [
         "inputs_child_labor",
         "inputs_forced_labor"
@@ -2643,7 +2942,7 @@
     },
     {
       "country": "Malaysia",
-      "good": "Cooking Oil (Palm Oil Blends)",
+      "good": "Cooking Oil (palm oil blends)",
       "exploitation": [
         "inputs_child_labor",
         "inputs_forced_labor"
@@ -2907,6 +3206,13 @@
     },
     {
       "country": "Mongolia",
+      "good": "Bovines",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Mongolia",
       "good": "Coal",
       "exploitation": [
         "child_labor"
@@ -2915,6 +3221,13 @@
     {
       "country": "Mongolia",
       "good": "Gold",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Mongolia",
+      "good": "Horses",
       "exploitation": [
         "child_labor"
       ]
@@ -3134,6 +3447,13 @@
     },
     {
       "country": "Nigeria",
+      "good": "Lithium",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Nigeria",
       "good": "Manioc/Cassava",
       "exploitation": [
         "child_labor"
@@ -3240,7 +3560,8 @@
       "country": "Pakistan",
       "good": "Cotton",
       "exploitation": [
-        "forced_labor"
+        "forced_labor",
+        "child_labor"
       ]
     },
     {
@@ -3526,6 +3847,13 @@
     },
     {
       "country": "Peru",
+      "good": "Coffee",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Peru",
       "good": "Fireworks",
       "exploitation": [
         "child_labor"
@@ -3548,6 +3876,13 @@
     },
     {
       "country": "Peru",
+      "good": "Melons",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Peru",
       "good": "Timber",
       "exploitation": [
         "forced_labor"
@@ -3556,6 +3891,13 @@
     {
       "country": "Philippines",
       "good": "Bananas",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Philippines",
+      "good": "Cattle",
       "exploitation": [
         "child_labor"
       ]
@@ -3630,7 +3972,21 @@
     },
     {
       "country": "Philippines",
+      "good": "Melons",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Philippines",
       "good": "Pornography",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Philippines",
+      "good": "Poultry",
       "exploitation": [
         "child_labor"
       ]
@@ -3679,7 +4035,7 @@
     },
     {
       "country": "Russia",
-      "good": "Cigarettes (Tobacco)",
+      "good": "Cigarettes (tobacco)",
       "exploitation": [
         "inputs_child_labor",
         "inputs_forced_labor"
@@ -3689,6 +4045,13 @@
           "country": "Malawi",
           "good": "Tobacco"
         }
+      ]
+    },
+    {
+      "country": "Russia",
+      "good": "Drones",
+      "exploitation": [
+        "forced_labor"
       ]
     },
     {
@@ -3705,6 +4068,20 @@
       "good": "Timber",
       "exploitation": [
         "forced_labor"
+      ]
+    },
+    {
+      "country": "Rwanda",
+      "good": "Gold Products",
+      "exploitation": [
+        "inputs_child_labor",
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Democratic Republic of the Congo",
+          "good": "Gold"
+        }
       ]
     },
     {
@@ -3746,6 +4123,13 @@
     },
     {
       "country": "Sierra Leone",
+      "good": "Gold",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Sierra Leone",
       "good": "Granite",
       "exploitation": [
         "child_labor"
@@ -3781,6 +4165,13 @@
       ]
     },
     {
+      "country": "Spain",
+      "good": "Strawberries",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
       "country": "Sudan",
       "good": "Gold",
       "exploitation": [
@@ -3796,7 +4187,28 @@
     },
     {
       "country": "Taiwan",
+      "good": "Bicycles",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "Taiwan",
+      "good": "Electronics",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "Taiwan",
       "good": "Fish",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "Taiwan",
+      "good": "Textiles",
       "exploitation": [
         "forced_labor"
       ]
@@ -3813,6 +4225,13 @@
     {
       "country": "Tanzania",
       "good": "Cattle",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Tanzania",
+      "good": "Cereal Grains",
       "exploitation": [
         "child_labor"
       ]
@@ -3841,6 +4260,13 @@
     {
       "country": "Tanzania",
       "good": "Nile Perch (fish)",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Tanzania",
+      "good": "Poultry",
       "exploitation": [
         "child_labor"
       ]
@@ -4034,6 +4460,68 @@
       ]
     },
     {
+      "country": "Turkey (Türkiye)",
+      "good": "Tobacco",
+      "exploitation": [
+        "child_labor"
+      ]
+    },
+    {
+      "country": "Turkiye",
+      "good": "Cigarettes (tobacco)",
+      "exploitation": [
+        "inputs_child_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Turkey (Türkiye)",
+          "good": "Tobacco"
+        }
+      ]
+    },
+    {
+      "country": "Turkiye",
+      "good": "Garments (cotton)",
+      "exploitation": [
+        "inputs_child_labor",
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Turkey (Türkiye), Tajikistan, and Turkmenistan",
+          "good": "Cotton"
+        }
+      ]
+    },
+    {
+      "country": "Turkiye",
+      "good": "Home Textiles (cotton)",
+      "exploitation": [
+        "inputs_child_labor",
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Turkey (Türkiye), Tajikistan, and Turkmenistan",
+          "good": "Cotton"
+        }
+      ]
+    },
+    {
+      "country": "Turkiye",
+      "good": "Hygiene Products (cotton)",
+      "exploitation": [
+        "inputs_child_labor",
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Turkey (Türkiye), Tajikistan, and Turkmenistan",
+          "good": "Cotton"
+        }
+      ]
+    },
+    {
       "country": "Turkmenistan",
       "good": "Cotton",
       "exploitation": [
@@ -4081,6 +4569,20 @@
       "good": "Gold",
       "exploitation": [
         "child_labor"
+      ]
+    },
+    {
+      "country": "Uganda",
+      "good": "Gold Products",
+      "exploitation": [
+        "inputs_child_labor",
+        "inputs_forced_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Democratic Republic of the Congo",
+          "good": "Gold"
+        }
       ]
     },
     {
@@ -4141,7 +4643,7 @@
     },
     {
       "country": "Ukraine",
-      "good": "Cigarettes (Tobacco)",
+      "good": "Cigarettes (tobacco)",
       "exploitation": [
         "inputs_child_labor",
         "inputs_forced_labor"
@@ -4165,6 +4667,32 @@
       "good": "Pornography",
       "exploitation": [
         "child_labor"
+      ]
+    },
+    {
+      "country": "United Arab Emirates",
+      "good": "Gold Jewelry",
+      "exploitation": [
+        "inputs_child_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Burkina Faso, Democratic Republic of the Congo, Ghana, Guinea, Mali, Sudan, and Zimbabwe",
+          "good": "Gold"
+        }
+      ]
+    },
+    {
+      "country": "United Arab Emirates",
+      "good": "Gold Products",
+      "exploitation": [
+        "inputs_child_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Burkina Faso, Democratic Republic of the Congo, Ghana, Guinea, Mali, Sudan, and Zimbabwe",
+          "good": "Gold"
+        }
       ]
     },
     {
@@ -4234,7 +4762,7 @@
     },
     {
       "country": "Vietnam",
-      "good": "Garments (Cotton)",
+      "good": "Garments (cotton)",
       "exploitation": [
         "inputs_forced_labor"
       ],
@@ -4324,9 +4852,29 @@
     },
     {
       "country": "Zambia",
+      "good": "Cobalt Ore (heterogenite)",
+      "exploitation": [
+        "forced_labor"
+      ]
+    },
+    {
+      "country": "Zambia",
       "good": "Copper Ore",
       "exploitation": [
         "child_labor"
+      ]
+    },
+    {
+      "country": "Zambia",
+      "good": "Copper Products",
+      "exploitation": [
+        "inputs_child_labor"
+      ],
+      "inputs": [
+        {
+          "country": "Zambia",
+          "good": "Copper Ore"
+        }
       ]
     },
     {
@@ -4347,7 +4895,8 @@
       "country": "Zambia",
       "good": "Manganese",
       "exploitation": [
-        "child_labor"
+        "child_labor",
+        "forced_labor"
       ]
     },
     {
